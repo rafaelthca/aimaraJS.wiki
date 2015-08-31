@@ -5,9 +5,9 @@ This javascript component was created as a response to other TreeView components
 
 The main objective of this component is to be able to dinamically add and remove nodes from the tree as fast as possible and also offer features to interact with the tree.
 
-[Component Usage](https://github.com/rafaelthca/aimaraJS/wiki/Usage)
+[Component First Usage](https://github.com/rafaelthca/aimaraJS/wiki/Usage)
 
-[Simple Example](http://rafaelthca.github.io/aimaraJS/Example.html)
+[Complete Example](http://rafaelthca.github.io/aimaraJS/Example.html)
 
 Features:
 
