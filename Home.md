@@ -1,4 +1,5 @@
-## AimaraJS - Pure Javascript TreeView Component
+![](http://rafaelthca.github.io/aimaraJS/images/aimarajs2.png)
+###  Pure Javascript TreeView Component
 
 This javascript component was created as a response to other TreeView components that did not satisfied my project requirements.
 
